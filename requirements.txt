@@ -1,0 +1,21 @@
+# ---- core app
+streamlit
+
+# ---- database: Supabase (free Postgres + Storage)
+supabase
+
+# ---- data / utils
+pandas
+Pillow
+requests
+
+# ---- LangChain + Azure OpenAI (Pydantic v2 compatible)
+langchain
+langchain-core
+langchain-openai
+openai
+httpx
+httpcore
+
+# ---- build tool
+pyinstaller
